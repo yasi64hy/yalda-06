@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7b1021">
+<title>فال حافظ شب یلدا | دبستان بیرجندی</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;
+background:radial-gradient(circle at 50% 0,#b52a3e 0,#64101f 42%,#21050b 100%);color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background-image:radial-gradient(#fff8 1px,transparent 1px);background-size:35px 35px;opacity:.18;pointer-events:none}
+.wrap{max-width:760px;margin:auto;padding:20px 14px 40px;position:relative}
+.card{background:linear-gradient(145deg,#fff9e9,#f5dfb8);color:#3b1715;border:3px solid #d5a94b;border-radius:28px;
+box-shadow:0 20px 55px #0008;padding:24px;text-align:center;position:relative;overflow:hidden}
+.school{font-size:15px;color:#7a1524;font-weight:700}.year{font-size:12px;color:#9b7040;margin-top:5px}
+h1{font-size:38px;margin:12px 0 3px;color:#861326;text-shadow:0 1px #fff}
+.sub{margin:0 0 18px;color:#6b4634;line-height:2}
+button{border:0;border-radius:18px;background:linear-gradient(#b52a3e,#7b1021);color:white;padding:15px 28px;
+font-size:18px;font-weight:bold;box-shadow:0 8px 18px #68102055;cursor:pointer}
+button:active{transform:scale(.98)}
+.result{display:none;margin-top:20px;background:#fffdf6;border:1px solid #d7bd8a;border-radius:20px;padding:20px;text-align:right}
+.result.show{display:block}.tag{color:#8d622c;font-size:13px;font-weight:bold;margin-bottom:12px}
+.verse{font-family:Georgia,"Times New Roman",serif;font-size:23px;line-height:2.25;text-align:center;color:#351815;white-space:pre-line}
+.interpret{margin-top:18px;padding:15px;border-radius:14px;background:#f8ecd5;line-height:2;color:#594337}
+.footer{margin-top:20px;color:#7d542d;font-size:13px;line-height:2}
+.music{margin:18px 0 0;padding:14px;border-radius:18px;background:#fff6dd;color:#5a3426}
+audio{width:100%;margin-top:10px}
+.fruit{position:fixed;top:-80px;font-size:42px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+.lantern{font-size:32px;margin:4px}
+.note{font-size:12px;color:#8a6a55;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="lantern">🏮 🍎 ❤️ 🍉 ❤️ 🍎 🏮</div>
+  <div class="school">دبستان دخترانه حاج مهدی بیرجندی</div>
+  <div class="year">سال تحصیلی ۱۴۰۶–۱۴۰۵</div>
+  <h1>فال حافظ یلدایی</h1>
+  <p class="sub">نیتی کنید، دلتان را آرام کنید و با یک لمس، دیوان حافظ را بگشایید...</p>
+  <button onclick="fortune()">🍉 دیوان حافظ را بگشا 🍉</button>
+  <div id="result" class="result">
+    <div id="tag" class="tag"></div>
+    <div id="verse" class="verse"></div>
+    <div id="interpret" class="interpret"></div>
+  </div>
+  <div class="music">
+    🎵 <b>موسیقی شب یلدا</b>
+    <audio id="audio" controls preload="metadata">
+      <source src="audio/Shabe-Toolani-Ali-Molaei.mp3" type="audio/mpeg">
+    </audio>
+    <div class="note">اگر فایل MP3 را داخل پوشه audio قرار دهید، موسیقی در همین صفحه پخش می‌شود.</div>
+  </div>
+  <div class="footer">شب یلدا مبارک ❤️<br><b>مدیریت و همکاران دبستان بیرجندی</b><br>با آرزوی شبی پر از مهر، سلامتی و خاطره‌های شیرین برای شما و خانواده عزیزتان</div>
+</div>
+</div>
+<script>
+const fales=[
+["دوش دیدم که ملائک در میخانه زدند\nگل آدم بسرشتند و به پیمانه زدند","این فال نوید رهایی از یک نگرانی و آغاز دوره‌ای روشن‌تر را می‌دهد. اگر تصمیمی در دل دارید، با آرامش و امید قدم اول را بردارید؛ گشایش نزدیک است."],
+["صبا به لطف بگو آن غزال رعنا را\nکه سر به کوه و بیابان تو داده‌ای ما را","خبر یا پیامی خوش می‌تواند فضای دل شما را تغییر دهد. در کاری که منتظر نتیجه‌اش هستید صبور باشید و اجازه ندهید عجله تصمیم شما را خراب کند."],
+["دل می‌رود ز دستم صاحب‌دلان خدا را\nدردا که راز پنهان خواهد شد آشکارا","موضوعی که مدت‌ها در دل نگه داشته‌اید به سمت روشن شدن می‌رود. صداقت و گفت‌وگوی آرام می‌تواند گرهی قدیمی را باز کند."],
+["ساقیا برخیز و درده جام را\nخاک بر سر کن غم ایام را","فال شما به رها کردن غم‌های گذشته اشاره دارد. فرصت تازه‌ای برای شادی و آرامش پیش روست؛ گذشته را بیش از اندازه با خود حمل نکنید."],
+["رونق عهد شباب است دگر بستان را\nمی‌رسد مژدهٔ گل بلبل خوش‌الحان را","نشانه‌ای از تازگی، خبر خوب و رونق در زندگی است. کاری که مدتی متوقف مانده می‌تواند دوباره جان بگیرد و نتیجه‌ای دلگرم‌کننده داشته باشد."],
+["هرگز نمیرد آن که دلش زنده شد به عشق\nثبت است بر جریدهٔ عالم دوام ما","محبت و کار نیکی که از دل انجام داده‌اید بی‌اثر نمی‌ماند. قدر رابطه‌های ارزشمند را بدانید و امید خود را حفظ کنید."],
+["ای نسیم سحر آرامگه یار کجاست\nمنزل آن مه عاشق‌کش عیار کجاست","دلتنگی و انتظار در این فال دیده می‌شود، اما نشانه‌های رسیدن خبر یا دیداری خوش نیز وجود دارد. عجله نکنید و به نشانه‌های کوچک توجه کنید."],
+["راهی‌ست راه عشق که هیچش کناره نیست\nآنجا جز آن که جان بسپارند چاره نیست","برای رسیدن به هدفی مهم باید کمی بیشتر دل به راه بدهید. نتیجه با پشتکار و صبر حاصل می‌شود؛ نیمه‌کاره رها کردن، بزرگ‌ترین مانع است."],
+["می‌دمد صبح و کله بست سحاب\nالصبوح الصبوح یا اصحاب","دوره‌ای سنگین رو به پایان است و صبح تازه‌ای در راه است. امیدتان را حفظ کنید؛ اتفاقی که منتظرش هستید می‌تواند زودتر از تصور شما رخ دهد."],
+["گفتم ای سلطان خوبان رحم کن بر این غریب\nگفت در دنبال دل، ره گم کند مسکین غریب","دل شما به دنبال چیزی ارزشمند است. پیش از هر تصمیم، خواسته واقعی خود را روشن کنید؛ وقتی مقصد مشخص شود، راه نیز آسان‌تر پیدا خواهد شد."]
+];
+function fortune(){
+ let i=Math.floor(Math.random()*fales.length), f=fales[i];
+ document.getElementById('tag').textContent='فال شماره '+(i+1)+' · به نیت شما';
+ document.getElementById('verse').textContent=f[0];
+ document.getElementById('interpret').innerHTML='<b>تعبیر فال:</b> '+f[1];
+ document.getElementById('result').classList.add('show');
+ document.getElementById('result').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function fruit(){
+ const e=document.createElement('div');e.className='fruit';
+ e.textContent=Math.random()>.5?'🍎':'🍎';e.style.left=Math.random()*100+'vw';
+ e.style.animationDuration=(5+Math.random()*6)+'s';e.style.fontSize=(25+Math.random()*28)+'px';
+ document.body.appendChild(e);setTimeout(()=>e.remove(),12000);
+}
+setInterval(fruit,650);
+</script>
+</body></html>
